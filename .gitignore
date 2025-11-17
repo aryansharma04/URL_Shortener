@@ -1,0 +1,19 @@
+# Node.js dependencies
+node_modules/
+
+# Environment files
+.env
+
+
+# Logs
+*.log
+
+# Terraform sensitive files
+terraform.tfstate
+terraform.tfstate.backup
+terra-key
+
+
+
+# Optional: lock files (keep if you want deterministic installs)
+pnpm-lock.yaml
